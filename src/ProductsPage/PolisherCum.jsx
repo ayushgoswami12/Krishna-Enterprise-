@@ -1,6 +1,8 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import PolisherImg from "./productsImg/POLISHER CUM ABRASIVE BELT MACHINE.jpg";
 
 function PolisherCum() {
@@ -47,20 +49,30 @@ function PolisherCum() {
 
     return (
         <div>
+            <SEO
+                title="Polisher Cum Abrasive Belt Machine | Krishna Enterprise Rajkot"
+                description="FastMake Polisher Cum Abrasive Belt Machine (2 HP to 5 HP, 2800 RPM, 50x2000mm belt) manufactured by Krishna Enterprise in Rajkot, Gujarat."
+                keywords="Polisher Cum Abrasive Belt Machine, FastMake Polisher, Krishna Enterprise Rajkot"
+                path="/product/5"
+                productSchema={{ name: "Polisher Cum Abrasive Belt Machine" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={PolisherImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
+                        width={800}
+                        height={1200}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
                         alt="Polisher Cum Abrasive Belt Machine"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
                         Polisher Cum Abrasive Belt Machine
-                    </h2>
+                    </h1>
                     {renderTable(tableData)} {/* Render the table */}
                 </div>
             </div>

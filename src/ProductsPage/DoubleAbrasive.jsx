@@ -1,6 +1,7 @@
-import React from "react";
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import DoubleAbrasiveImg from "./productsImg/DOUBLESIDE ABRASIVE BELT GRINDER THREE PHASE.jpg";
 
 function DoubleAbrasive() {
@@ -42,20 +43,30 @@ function DoubleAbrasive() {
 
     return (
         <div>
+            <SEO
+                title="Doubleside Abrasive Belt Grinder Three Phase | Krishna Enterprise Rajkot"
+                description="FastMake Doubleside Abrasive Belt Grinder Three Phase (2 HP & 3 HP, 2800 RPM, 50x2000mm belt) by Krishna Enterprise in Rajkot, Gujarat."
+                keywords="Doubleside Abrasive Belt Grinder, Three Phase Belt Grinder, FastMake Rajkot"
+                path="/product/2"
+                productSchema={{ name: "Doubleside Abrasive Belt Grinder Three Phase" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={DoubleAbrasiveImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-                        alt="Double Abrasive Belt Grinder"
+                        width={800}
+                        height={1200}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+                        alt="Doubleside Abrasive Belt Grinder Three Phase"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
                         DOUBLESIDE ABRASIVE BELT GRINDER THREE PHASE
-                    </h2>
+                    </h1>
                     {renderTable(tableData)} {/* Render the table */}
                 </div>
             </div>

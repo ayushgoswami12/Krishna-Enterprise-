@@ -1,7 +1,9 @@
-import React, { useEffect } from "react";
+import { useEffect } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import BenchGrinderImg from "./productsImg/BENCH GRINDERS (FOUR BEARINGS) THREE PHASE.jpg";
 
 function BenchGrinder() {
@@ -57,21 +59,31 @@ function BenchGrinder() {
 
   return (
     <div>
+      <SEO
+        title="Bench Grinders (Four Bearings) Three Phase | Krishna Enterprise Rajkot"
+        description="FastMake Bench Grinders (Four Bearings) Three Phase (2 HP to 7.5 HP, 2800 RPM) manufactured by Krishna Enterprise in Rajkot, Gujarat."
+        keywords="Bench Grinder Four Bearings Three Phase, FastMake Bench Grinder, Krishna Enterprise Rajkot"
+        path="/product/1"
+        productSchema={{ name: "Bench Grinders (Four Bearings) Three Phase" }}
+      />
       <Navbar />
       <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
         <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-          <img
+          <OptimizedImage
             src={BenchGrinderImg}
+            width={800}
+            height={1200}
+            priority
             className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 object-contain max-h-[50vh]"
-            alt="Bench Grinder"
+            alt="Bench Grinders (Four Bearings) Three Phase"
             onClick={() => handleImageClick(1)}
           />
         </div>
 
         <div className="lg:w-1/2 w-full">
-          <h2 className="text-4xl font-bold mb-6 text-gray-800">
+          <h1 className="text-4xl font-bold mb-6 text-gray-800">
             BENCH GRINDERS (FOUR BEARINGS) THREE PHASE
-          </h2>
+          </h1>
           {renderTable(tableData)} {/* Render the table here */}
         </div>
       </div>

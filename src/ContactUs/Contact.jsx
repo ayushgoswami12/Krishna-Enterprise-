@@ -1,6 +1,7 @@
-import React, { useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import emailjs from 'emailjs-com';
 import Navbar from "../HomePage/Navbar";
+import SEO from "../components/SEO";
 
 const Contact = () => {
     const form = useRef();
@@ -25,11 +26,17 @@ const Contact = () => {
 
     return (
         <>
+            <SEO
+                title="Contact Us | Krishna Enterprise Rajkot (FastMake)"
+                description="Contact Krishna Enterprise in Kotharia, Rajkot, Gujarat for Electric Motors, Buff Polishers, Belt Grinders & Bench Grinders. Call +91-9106243213 or email info@krishnafastmake.com."
+                keywords="Contact Krishna Enterprise Rajkot, FastMake Phone Number, Industrial Machinery Rajkot Address"
+                path="/Contact"
+            />
             <Navbar />
             <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100 px-4 sm:px-6 lg:px-8">
                 <div className="w-full max-w-6xl mx-auto flex flex-col md:flex-row space-y-6 md:space-y-0 md:space-x-6">
                     <div className="md:w-1/2 p-6 bg-white rounded-lg shadow-md">
-                        <h2 className="text-2xl sm:text-3xl font-bold mb-6 text-center text-teal-600">Contact Us</h2>
+                        <h1 className="text-2xl sm:text-3xl font-bold mb-6 text-center text-teal-600">Contact Us</h1>
                         <form ref={form} onSubmit={sendEmail} className="space-y-4">
                             <div>
                                 <label className="block text-gray-700 mb-2" htmlFor="name">Name:</label>
@@ -107,7 +114,7 @@ const Contact = () => {
                         <div className="space-y-4">
                             <div>
                                 <h3 className="font-bold sm:text-2xl">Address:</h3>
-                                <p>Krishna Enterprise</p>
+                                <p>PLOT NO. 87, BHAGYALAXMI SEAT METAL, HARI OM IND. AREA, Kotharia, Gujarat 360022</p>
                                 <p>RAJKOT</p>
                             </div>
                             <div>

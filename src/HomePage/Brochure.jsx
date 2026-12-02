@@ -1,4 +1,3 @@
-import React from "react";
 import { motion } from "framer-motion";
 
 function BrochurePage() {
@@ -28,7 +27,7 @@ function BrochurePage() {
           <div className="max-w-md mx-auto">
             
             {/* Animated Heading */}
-            <motion.h1
+            <motion.h2
               initial={{ opacity: 0, x: -50 }}
             //   animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
@@ -36,7 +35,7 @@ function BrochurePage() {
               className="text-xl sm:text-2xl font-semibold text-center sm:text-left text-black"
             >
               Download Our Brochure 
-            </motion.h1>
+            </motion.h2>
 
             {/* Animated Introduction */}
             <motion.p

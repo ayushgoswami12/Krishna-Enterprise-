@@ -1,6 +1,8 @@
 import { useEffect } from "react";
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import FlangeMountingImg from "./productsImg/Three Phase , 415 V, 50 Hz, Flange MountingInduction Motors.jpg";
 
 function FlangeMounting() {
@@ -86,22 +88,32 @@ function FlangeMounting() {
 
   return (
     <div>
+      <SEO
+        title="Flange Mounting Three Phase Induction Motors | Krishna Enterprise Rajkot"
+        description="FastMake A-Class Three Phase 415V 50Hz Flange Mounting Induction Motors (720, 960, 1440, 2800 RPM) by Krishna Enterprise, Rajkot."
+        keywords="Flange Mounting Induction Motors, Three Phase Motor 415V, FastMake Rajkot"
+        path="/product/7"
+        productSchema={{ name: "A (Class) Three Phase 415V 50Hz Flange Mounting Induction Motors" }}
+      />
       <Navbar />
       <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
         {/* Left Section - Image */}
         <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-          <img
+          <OptimizedImage
             src={FlangeMountingImg}
-            className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
+            width={1200}
+            height={800}
+            priority
+            className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
             alt="Flange Mounting Induction Motors"
           />
         </div>
 
         {/* Right Section - Specifications */}
         <div className="lg:w-1/2 w-full">
-          <h2 className="text-4xl font-bold my-4 py-5 text-center lg:text-left text-gray-800">
+          <h1 className="text-4xl font-bold my-4 py-5 text-center lg:text-left text-gray-800">
             A (CLASS) Three Phase , 415 V, 50 Hz, Flange Mounting Induction Motors
-          </h2>
+          </h1>
 
           {/* Table 1 */}
           {renderTable(tableData1)}

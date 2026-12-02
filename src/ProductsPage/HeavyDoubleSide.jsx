@@ -1,5 +1,7 @@
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import HeavyDoubleSideImg from "./productsImg/HEAVY DOUBLE SIDE ABRASIVE BELT GRINDER.jpg";
 import { useEffect } from "react";
 
@@ -46,20 +48,30 @@ function HeavyDoubleSide() {
 
     return (
         <div>
+            <SEO
+                title="Heavy Double Side Abrasive Belt Grinder | Krishna Enterprise Rajkot"
+                description="FastMake Heavy Double Side Abrasive Belt Grinder (3 HP & 5 HP, Three Phase, 2800 RPM, 50x2000mm belt) manufactured by Krishna Enterprise, Rajkot."
+                keywords="Heavy Double Side Abrasive Belt Grinder, FastMake Belt Grinder, Krishna Enterprise Rajkot"
+                path="/product/16"
+                productSchema={{ name: "Heavy Double Side Abrasive Belt Grinder" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={HeavyDoubleSideImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
+                        width={1200}
+                        height={800}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
                         alt="Heavy Double Side Abrasive Belt Grinder"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
                     HEAVY DOUBLE SIDE ABRASIVE BELT GRINDER
-                    </h2>
+                    </h1>
                     {renderTable(tableData)}
                 </div>
             </div>

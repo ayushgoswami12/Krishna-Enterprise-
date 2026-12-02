@@ -1,5 +1,7 @@
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import FlexibleshaftGrinderImg from "./productsImg/FLEXIBLE SHAFT GRINDERS(WITHOUT SHAFT).jpg";
 import { useEffect } from "react";
 
@@ -43,20 +45,30 @@ function FlexibleshaftGrinder() {
 
     return (
         <div>
+            <SEO
+                title="Flexible Shaft Grinders (Without Shaft) | Krishna Enterprise Rajkot"
+                description="FastMake Flexible Shaft Grinders (Without Shaft) (1 HP to 2 HP, Three & Single Phase, 2 to 3 Mts. shaft length) manufactured by Krishna Enterprise, Rajkot."
+                keywords="Flexible Shaft Grinder, FastMake Flexible Shaft Grinder, Krishna Enterprise Rajkot"
+                path="/product/15"
+                productSchema={{ name: "Flexible Shaft Grinders (Without Shaft)" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={FlexibleshaftGrinderImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-                        alt="Flexible Shaft Grinders Without Shaft"
+                        width={1200}
+                        height={800}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+                        alt="Flexible Shaft Grinders (Without Shaft)"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
                     FLEXIBLE SHAFT GRINDERS (WITHOUT SHAFT)
-                    </h2>
+                    </h1>
                     {renderTable(tableData)}
                 </div>
             </div>

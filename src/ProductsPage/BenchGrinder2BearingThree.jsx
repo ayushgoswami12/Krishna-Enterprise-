@@ -1,5 +1,7 @@
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import BenchGrinder2BearingSingleImg from "./productsImg/BENCH GRINDER TWO BEARING SINGLE.jpg";
 import { useEffect } from "react";
 
@@ -47,20 +49,30 @@ function BenchGrinder2BearingThree() {
 
     return (
         <div>
+            <SEO
+                title="Bench Grinder Two Bearing Three Phase | Krishna Enterprise Rajkot"
+                description="FastMake Bench Grinder Two Bearing Three Phase (2 HP to 7.5 HP, 2800 RPM) manufactured by Krishna Enterprise in Rajkot, Gujarat."
+                keywords="Bench Grinder Two Bearing Three Phase, FastMake Bench Grinder, Krishna Enterprise Rajkot"
+                path="/product/13"
+                productSchema={{ name: "Bench Grinder Two Bearing Three Phase" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={BenchGrinder2BearingSingleImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-                        alt="Bench Grinder Two Bearing Three Phase" // Updated alt text
+                        width={1200}
+                        height={800}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+                        alt="Bench Grinder Two Bearing Three Phase"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
-                        BENCH GRINDER TWO BEARING THREE Phase {/* Updated heading */}
-                    </h2>
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
+                        BENCH GRINDER TWO BEARING THREE Phase
+                    </h1>
                     {renderTable(tableData)}
                 </div>
             </div>

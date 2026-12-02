@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { Link, useLocation } from "react-router-dom";
 import Logo from "./mainlogo.png";
 import "./Navbar.css";
@@ -42,8 +42,17 @@ function Navbar() {
 
         {/* Logo Section */}
         <div className="flex-shrink-0 gap-28 mx-6 ml-12 flex justify-center">
-          <Link to="/">
-            <img src={Logo} alt="Logo" className="h-12 sm:h-16" />
+          <Link to="/" aria-label="Krishna Enterprise Home">
+            <img
+              src={Logo}
+              alt="Krishna Enterprise FastMake Logo"
+              width={520}
+              height={255}
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+              className="h-12 sm:h-16 w-auto"
+            />
           </Link>
         </div>
 

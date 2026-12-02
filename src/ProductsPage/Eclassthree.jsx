@@ -1,5 +1,7 @@
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import EclassthreeImg from "./productsImg/E (class) Three Phase , 415 V, 50 Hz, Induction Motors.jpg";
 import { useEffect } from "react";
 
@@ -51,20 +53,30 @@ function Eclassthree() {
 
     return (
         <div>
+            <SEO
+                title="E (Class) Three Phase 415V 50Hz Induction Motors | Krishna Enterprise Rajkot"
+                description="FastMake E-Class Three Phase 415V 50Hz Induction Motors (0.5 HP to 10 HP, 1440 RPM) manufactured by Krishna Enterprise, Rajkot."
+                keywords="E Class Induction Motor, Three Phase 415V Motor, Electric Motor Rajkot, FastMake"
+                path="/product/3"
+                productSchema={{ name: "E (Class) Three Phase 415V 50Hz Induction Motors" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={EclassthreeImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-                        alt="E-Class Induction Motors"
+                        width={1200}
+                        height={800}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+                        alt="E-Class Three Phase 415V 50Hz Induction Motors"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
                         E (Class) Three Phase, 415 V, 50 Hz, Induction Motors
-                    </h2>
+                    </h1>
                     {renderTable(tableData)} {/* Render the table */}
                 </div>
             </div>

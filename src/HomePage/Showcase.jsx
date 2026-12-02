@@ -1,7 +1,8 @@
 import "./Showcase.css";
 import Arrow from "./Arrow.svg";
-// import Image3 from "../SiteImages/Industrial-Photoshoot.jpg";
+import FallbackImg from "./1000035617.jpg";
 import CountUp from "react-countup";
+import OptimizedImage from "../components/OptimizedImage";
 
 import { useInView } from "react-intersection-observer";
 import { motion } from 'framer-motion';
@@ -44,19 +45,23 @@ function Showcase() {
             transition={{ duration: 1.5, delay: 0.1 }}
             whileInView={{ opacity: 1, x: 0 }}
           >
-            <img
-              className="w-[90vw] md:w-[40vw] rounded-md"
+            <OptimizedImage
+              className="w-[90vw] md:w-[40vw] h-auto rounded-md object-cover"
               src="https://images.pexels.com/photos/3846390/pexels-photo-3846390.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1"
+              fallbackSrc={FallbackImg}
+              alt="Industrial manufacturing facility and precision machinery"
+              width={1260}
+              height={750}
             />
           </motion.div>
           <motion.div initial={{ opacity: 0, x: 10 }}
             transition={{ duration: 1.5, delay: 0.1 }}
             whileInView={{ opacity: 1, x: 0 }}
             className="w-[100%] md:w-[50vw] flex flex-col">
-            <h1 className="text-xl font-bold pb-2 text-gray-600 tracking-widest">THIS IS </h1>
-            <h1 className="text-3xl md:text-5xl font-bold pb-2 text-teal-600">
-              "Krishna <span className="text-teal-600">Enterprise ."</span>
-            </h1>
+            <p className="text-xl font-bold pb-2 text-gray-600 tracking-widest">THIS IS </p>
+            <h2 className="text-3xl md:text-5xl font-bold pb-2 text-teal-600">
+              &ldquo;Krishna <span className="text-teal-600">Enterprise .&rdquo;</span>
+            </h2>
             <p className="text-gray-500 text-base md:text-xl font-bold pt-8">
               <span className="text-teal-600">Krishna </span>
               <span className="text-black"> Enterprise</span> is a metal casting
@@ -79,18 +84,18 @@ function Showcase() {
             </p>
             <div className="flex flex-col md:flex-row gap-10 pt-5">
               <div className="flex items-center gap-3">
-                <img className="w-[10vw] md:w-[5vw]" src={Arrow}></img>
-                <h1 className="text-2xl md:text-4xl w-[40vw] md:w-[20vw] text-gray-500 font-bold">
+                <img className="w-[10vw] md:w-[5vw] h-auto" src={Arrow} alt="" aria-hidden="true" loading="lazy" decoding="async" width={64} height={64} />
+                <h3 className="text-2xl md:text-4xl w-[40vw] md:w-[20vw] text-gray-500 font-bold">
                   <span className="text-black block">100% Client</span>
                   Satisfaction
-                </h1>
+                </h3>
               </div>
               <div className="flex items-center gap-3">
-                <img className="w-[10vw] md:w-[5vw]" src={Arrow}></img>
-                <h1 className="text-2xl md:text-4xl w-[40vw] md:w-[20vw] text-gray-500 font-bold">
+                <img className="w-[10vw] md:w-[5vw] h-auto" src={Arrow} alt="" aria-hidden="true" loading="lazy" decoding="async" width={64} height={64} />
+                <h3 className="text-2xl md:text-4xl w-[40vw] md:w-[20vw] text-gray-500 font-bold">
                   <span className="text-black block">Cutting Edge</span>
                   Technology
-                </h1>
+                </h3>
               </div>
             </div>
           </motion.div>

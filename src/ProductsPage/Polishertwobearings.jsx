@@ -1,5 +1,7 @@
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import PolishertwobearingsImg from "./productsImg/POLISHERS(TWO BEARINGS) THREE & SINGLE PHASE.jpg";
 import { useEffect } from "react";
 
@@ -51,20 +53,30 @@ function Polishertwobearings() {
 
     return (
         <div>
+            <SEO
+                title="Polishers (Two Bearings) Three & Single Phase | Krishna Enterprise Rajkot"
+                description="FastMake Polishers (Two Bearings) Three & Single Phase (0.25 HP to 7.5 HP, 2800 RPM) manufactured by Krishna Enterprise in Rajkot, Gujarat."
+                keywords="Buff Polisher Two Bearings, Three and Single Phase Polisher, FastMake Rajkot"
+                path="/product/10"
+                productSchema={{ name: "Polishers (Two Bearings) Three & Single Phase" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={PolishertwobearingsImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-                        alt="Polisher Two Bearings" // Updated alt text
+                        width={800}
+                        height={1200}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+                        alt="Polishers (Two Bearings) Three & Single Phase"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
                         POLISHERS (TWO BEARINGS) THREE & SINGLE PHASE
-                    </h2>
+                    </h1>
                     {renderTable(tableData)}
                 </div>
             </div>

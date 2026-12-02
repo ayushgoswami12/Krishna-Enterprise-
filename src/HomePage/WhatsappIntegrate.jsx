@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import WhatsAppModal from './WhatsAppModal'; // Adjust the import path as needed
 
 function WhatsappIntegrate() {

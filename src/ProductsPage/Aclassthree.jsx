@@ -2,6 +2,8 @@ import { useEffect } from "react";
 import { motion } from "framer-motion";
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import AclassthreeImg from "./productsImg/A (CLASS) Three Phase.jpg";
 
 function Aclassthree() {
@@ -60,6 +62,13 @@ function Aclassthree() {
 
   return (
     <div>
+      <SEO
+        title="A (Class) Three Phase Induction Motor | Krishna Enterprise Rajkot"
+        description="FastMake A-Class Three Phase Induction Motors (0.5 HP to 10 HP, 1440 RPM) by Krishna Enterprise, Rajkot, Gujarat."
+        keywords="A Class Three Phase Induction Motor, FastMake Electric Motor, Krishna Enterprise Rajkot"
+        path="/product/4"
+        productSchema={{ name: "A (Class) Three Phase Induction Motor" }}
+      />
       <Navbar />
       <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
         <motion.div
@@ -68,22 +77,25 @@ function Aclassthree() {
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 0.5 }}
         >
-          <img
+          <OptimizedImage
             src={AclassthreeImg}
-            className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-            alt="A (CLASS) Three Phase"
+            width={1200}
+            height={800}
+            priority
+            className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+            alt="A (Class) Three Phase Induction Motor"
           />
         </motion.div>
 
         <div className="lg:w-1/2 w-full">
-          <motion.h2
+          <motion.h1
             className="text-4xl font-bold my-4 py-5 text-center lg:text-left text-gray-800"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5 }}
           >
             A (CLASS) Three Phase
-          </motion.h2>
+          </motion.h1>
 
           {renderTable(tableData1)}
         </div>

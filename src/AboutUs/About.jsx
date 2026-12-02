@@ -1,28 +1,38 @@
-import React from 'react';
 import AboutUs from "./output.jpg";
-import Journey from "./journey.jpg"
+import Journey from "./journey.jpg";
 import Navbar from "../HomePage/Navbar";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 
 function About() {
   return (
     <>
+      <SEO
+        title="About Us | Krishna Enterprise Rajkot (FastMake) - Since 1996"
+        description="Learn about Krishna Enterprise, established in 1996 in Rajkot, Gujarat. Leading manufacturer of FastMake Electric Motors, Buff Polishers, Belt Grinders, and Bench Grinders."
+        keywords="About Krishna Enterprise, FastMake Rajkot, Industrial Machinery Manufacturer Gujarat, Electric Motors Rajkot since 1996"
+        path="/About"
+      />
       <Navbar />
       <div className="bg-gray-100 py-12">
         <div className="mx-auto px-4 lg:px-8 flex flex-col lg:flex-row items-center lg:items-start">
           <div className="lg:w-1/2 p-6 lg:p-8 flex justify-center lg:justify-start">
-            <img
+            <OptimizedImage
               src={AboutUs}
-              className="w-full lg:w-3/4 xl:w-2/3 rounded-lg shadow-lg object-cover"
-              alt="About Us"
+              className="w-full lg:w-3/4 xl:w-2/3 h-auto rounded-lg shadow-lg object-cover"
+              alt="About Krishna Enterprise in Rajkot"
+              width={512}
+              height={512}
+              priority
             />
           </div>
           <div className="lg:w-1/2 p-6 lg:p-8 max-w-xl">
             <p className="text-red-600 text-3xl sm:text-4xl font-bold mb-4">
               ABOUT US →
             </p>
-            <p className="text-3xl sm:text-5xl font-bold text-gray-800 mb-6 pt-10">
+            <h1 className="text-3xl sm:text-5xl font-bold text-gray-800 mb-6 pt-10">
               About Us
-            </p>
+            </h1>
             <p className="text-lg text-gray-800 font-[400] leading-relaxed mb-8">
               Krishna Enterprise is a leading manufacturer of Electric Motors, Buff Polishers, Belt Grinders, and Bench Grinders. Established in 1996, Krishna Enterprise has consistently delivered high-quality products and services to our valued customers.
             </p>
@@ -54,10 +64,12 @@ function About() {
             </p>
           </div>
           <div className="lg:w-1/2 p-6 lg:p-8 flex justify-center lg:justify-end">
-            <img
+            <OptimizedImage
               src={Journey}
-              className="w-full lg:w-3/4 xl:w-2/3 rounded-lg shadow-lg object-cover"
-              alt="Our Journey"
+              className="w-full lg:w-3/4 xl:w-2/3 h-auto rounded-lg shadow-lg object-cover"
+              alt="Our Journey at Krishna Enterprise Rajkot"
+              width={640}
+              height={640}
             />
           </div>
         </div>

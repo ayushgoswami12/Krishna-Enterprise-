@@ -1,5 +1,7 @@
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import GrindercumPolisher2BearingsImg from "./productsImg/GRINDERS CUM POLISHERS (TWO BEARINGS).jpg";
 import { useEffect } from "react";
 
@@ -53,20 +55,30 @@ function GrindercumPolisher2Bearings() {
 
     return (
         <div>
+            <SEO
+                title="Grinders Cum Polishers (Two Bearings) | Krishna Enterprise Rajkot"
+                description="FastMake Grinders Cum Polishers (Two Bearings) (0.25 HP to 3 HP, Three & Single Phase, 2800 RPM) manufactured by Krishna Enterprise in Rajkot, Gujarat."
+                keywords="Grinders Cum Polishers Two Bearings, FastMake Polisher Grinder, Krishna Enterprise Rajkot"
+                path="/product/14"
+                productSchema={{ name: "Grinders Cum Polishers (Two Bearings)" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={GrindercumPolisher2BearingsImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-                        alt="Bench Grinder Two Bearing Three Phase"
+                        width={1200}
+                        height={800}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+                        alt="Grinders Cum Polishers (Two Bearings)"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
                     GRINDERS CUM POLISHERS (TWO BEARINGS)
-                    </h2>
+                    </h1>
                     {renderTable(tableData)}
                 </div>
             </div>

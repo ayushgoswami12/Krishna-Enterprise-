@@ -1,39 +1,22 @@
-import React from 'react';
-import { Helmet } from 'react-helmet';
 import MainImg1 from "./1000035617.jpg";
 import { Link } from "react-router-dom";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import "./MainPage.css";
 
 function MainPage() {
   return (
     <>
-      <Helmet>
-        <title>Welcome to Krishna Enterprise | Electric Motors, Buff Polishers, Belt Grinders & Bench Grinders</title>
-        <meta name="description" content="Welcome to Krishna Enterprise, the leading manufacturer of Electric Motors, Buff Polishers, Belt Grinders & Bench Grinders under the Brand FastMake in Rajkot." />
-        <meta name="keywords" content="Krishna Enterprise, Welcome to Krishna Enterprise, Rajkot, Belt Grinders, Bench Grinders" />
-        <script type="application/ld+json">
-          {`
-            {
-              "@context": "http://schema.org",
-              "@type": "LocalBusiness",
-              "name": "Krishna Enterprise",
-              "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "[Your Street Address]",
-                "addressLocality": "Rajkot",
-                "addressRegion": "GJ",
-                "postalCode": "[Your Postal Code]",
-                "addressCountry": "IN"
-              },
-              "telephone": "[Your Phone Number]"
-            }
-          `}
-        </script>
-      </Helmet>
+      <SEO
+        title="Krishna Enterprise Rajkot | Electric Motors, Buff Polishers & Grinders (FastMake)"
+        description="Welcome to Krishna Enterprise (FastMake), the leading manufacturer of Electric Motors, Buff Polishers, Belt Grinders & Bench Grinders in Rajkot, Gujarat."
+        keywords="Krishna Enterprise Rajkot, FastMake, Electric Motors Rajkot, Buff Polishers, Belt Grinders, Bench Grinders, Industrial Machinery Gujarat"
+        path="/"
+      />
       {/* Main Heading */}
-      <div className="mainHeading text-4xl sm:text-5xl md:text-6xl font-bold my-5 text-center px-4">
-        Welcome to <span className="highlight">"Krishna Enterprise."</span>
-      </div>
+      <h1 className="mainHeading text-4xl sm:text-5xl md:text-6xl font-bold my-5 text-center px-4">
+        Welcome to <span className="highlight">&ldquo;Krishna Enterprise.&rdquo;</span>
+      </h1>
 
       {/* Content Section */}
       <div className="flex md:mt-32 mt-10 flex-col md:flex-row justify-around items-center px-4">
@@ -59,10 +42,13 @@ function MainPage() {
 
         {/* Image Content */}
         <div className="w-full md:w-[30vw] p-4 text-center">
-          <img
+          <OptimizedImage
             src={MainImg1}
-            alt="Electric Motor by Krishna Enterprise in Rajkot"
-            className="mx-auto w-[80%] max-w-[300px] md:max-w-[600px]"
+            alt="Double Side Abrasive Belt Grinder and Electric Motor by Krishna Enterprise in Rajkot"
+            width={1000}
+            height={943}
+            priority
+            className="mx-auto w-[80%] max-w-[300px] md:max-w-[600px] h-auto"
           />
         </div>
       </div>

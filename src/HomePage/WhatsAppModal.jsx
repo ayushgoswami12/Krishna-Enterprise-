@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import PropTypes from 'prop-types';
 import { FaTimes } from 'react-icons/fa';
 import Wp from "./whatsapp.png";
 
@@ -15,7 +15,7 @@ function WhatsAppModal({ isOpen, onClose }) {
           </button>
         </div>
         <div className="text-center">
-          <img src={Wp} alt="WhatsApp" className="w-16 h-16 mx-auto mb-4" />
+          <img src={Wp} alt="WhatsApp Krishna Enterprise" width={64} height={64} loading="lazy" decoding="async" className="w-16 h-16 mx-auto mb-4" />
           <p className="">Feel free to reach out through WhatsApp. </p>
           <p className="mb-4">Contact us Now !</p>
           <a
@@ -31,5 +31,10 @@ function WhatsAppModal({ isOpen, onClose }) {
     </div>
   );
 }
+
+WhatsAppModal.propTypes = {
+  isOpen: PropTypes.bool.isRequired,
+  onClose: PropTypes.func.isRequired,
+};
 
 export default WhatsAppModal;

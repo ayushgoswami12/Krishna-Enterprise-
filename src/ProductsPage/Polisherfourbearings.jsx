@@ -1,5 +1,7 @@
 import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
+import SEO from "../components/SEO";
+import OptimizedImage from "../components/OptimizedImage";
 import PolisherfourbearingsImg from "./productsImg/POLISHERS(FOUR BEARINGS) THREE PHASE.jpg";
 import { useEffect } from "react";
 
@@ -47,20 +49,30 @@ function Polisherfourbearings() {
 
     return (
         <div>
+            <SEO
+                title="Polishers (Four Bearings) Three Phase | Krishna Enterprise Rajkot"
+                description="FastMake Polishers (Four Bearings) Three Phase (2 HP to 7.5 HP, 2800 RPM) manufactured by Krishna Enterprise in Rajkot, Gujarat."
+                keywords="Buff Polisher Four Bearings, Three Phase Polisher, FastMake Rajkot"
+                path="/product/11"
+                productSchema={{ name: "Polishers (Four Bearings) Three Phase" }}
+            />
             <Navbar />
             <div className="mx-auto px-4 flex flex-col lg:flex-row items-start lg:items-center gap-4 py-6 bg-gray-50">
                 <div className="lg:w-[35vw] w-full flex justify-center lg:justify-start">
-                    <img
+                    <OptimizedImage
                         src={PolisherfourbearingsImg}
-                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2"
-                        alt="Polisher Four Bearings" // More descriptive alt text
+                        width={800}
+                        height={1200}
+                        priority
+                        className="w-full sm:w-2/3 lg:w-3/4 xl:w-2/3 lg:ml-32 border-2 h-auto"
+                        alt="Polishers (Four Bearings) Three Phase"
                     />
                 </div>
 
                 <div className="lg:w-1/2 w-full">
-                    <h2 className="text-4xl font-bold mb-6 text-gray-800">
-                        POLISHERS (FOUR BEARINGS) THREE PHASE  {/* Corrected title */}
-                    </h2>
+                    <h1 className="text-4xl font-bold mb-6 text-gray-800">
+                        POLISHERS (FOUR BEARINGS) THREE PHASE
+                    </h1>
                     {renderTable(tableData)}
                 </div>
             </div>
