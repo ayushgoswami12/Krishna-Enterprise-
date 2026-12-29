@@ -904,7 +904,7 @@ function StarRating({ rating }) {
 
 function ReviewsSection({
   eyebrow = "Client Reviews",
-  title = "Trusted on the shop floor.",
+  title = "Built for Indian industry: FastMake reviews.",
   intro = "Feedback from workshops, foundries, and manufacturers running FastMake grinders, polishers, and electric motors across India.",
   reviews = DEFAULT_REVIEWS,
   googleReviewUrl = "",
