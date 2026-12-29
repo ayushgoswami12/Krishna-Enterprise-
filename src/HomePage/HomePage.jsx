@@ -7,6 +7,8 @@ import ProductListing from './ProductListing'
 import ContactCopy from './ContactCopy'
 import WhatsappIntegrate from './WhatsappIntegrate'
 import Brochure from './Brochure'
+import ReviewsSection from "./ReviewsSection";
+
 import IndustriesCarousel from "./IndustriesCarousel";
 
 
@@ -20,6 +22,7 @@ function HomePage() {
       <ProductListing></ProductListing>
       <Brochure></Brochure>
       <IndustriesCarousel></IndustriesCarousel>
+      <ReviewsSection></ReviewsSection>
       <ContactCopy></ContactCopy>
       <Footer></Footer>
     </div>
