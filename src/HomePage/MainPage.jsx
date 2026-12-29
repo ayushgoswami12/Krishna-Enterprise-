@@ -10,7 +10,7 @@ import {
   useTransform,
 } from "framer-motion";
 import SEO from "../components/SEO";
-import HeroBg from "./NewWp.png";
+import HeroBg from "./NewWp.webp";
 import "./Hero.css";
 
 const EASE = [0.22, 1, 0.36, 1];
