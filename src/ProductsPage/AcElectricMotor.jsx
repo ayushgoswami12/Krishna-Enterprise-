@@ -6,7 +6,7 @@ import ContactCopy from "../HomePage/ContactCopy";
 import SEO from "../components/SEO";
 import OptimizedImage from "../components/OptimizedImage";
 import EclassthreeImg from "./productsImg/E (class) Three Phase , 415 V, 50 Hz, Induction Motors.jpg";
-import AclassthreeImg from "./productsImg/A (CLASS) Three Phase.jpg";
+import AclassthreeImg from "./productsImg/ACMOTORNew.jpeg";
 import FlangeMountingImg from "./productsImg/Three Phase , 415 V, 50 Hz, Flange MountingInduction Motors.jpg";
 
 const EASE = [0.22, 1, 0.36, 1];

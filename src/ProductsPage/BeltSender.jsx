@@ -5,7 +5,7 @@ import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
 import SEO from "../components/SEO";
 import OptimizedImage from "../components/OptimizedImage";
-import BeltSenderImg from "./productsImg/BELT SANDER MACHINE.jpg";
+import BeltSenderImg from "./productsImg/AbrasiveBeltNew.jpeg";
 
 const EASE = [0.22, 1, 0.36, 1];
 const PHONE_1 = "+919106243213";

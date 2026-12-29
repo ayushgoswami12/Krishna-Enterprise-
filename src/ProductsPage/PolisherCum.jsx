@@ -6,7 +6,7 @@ import Navbar from "../HomePage/Navbar";
 import ContactCopy from "../HomePage/ContactCopy";
 import SEO from "../components/SEO";
 import OptimizedImage from "../components/OptimizedImage";
-import PolisherImg from "./productsImg/POLISHER CUM ABRASIVE BELT MACHINE.jpg";
+import PolisherImg from "./productsImg/polisherNew.jpg";
 
 const EASE = [0.22, 1, 0.36, 1];
 const PHONE_1 = "+919106243213";
