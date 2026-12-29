@@ -31,12 +31,13 @@ const DEFAULT_ITEMS = [
     image:
       "https://images.pexels.com/photos/34083297/pexels-photo-34083297.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1000",
   },
-  {
+   {
     title: "Hardware",
     machines: "Buff polishers, bench grinders, belt grinders",
     image:
-      "https://images.pexels.com/photos/16515/pexels-photo-16515.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=800&h=1000",
+      "https://tiimg.tistatic.com/fp/1/006/950/hardware-fastener-iron-nuts-029.jpg",
   },
+
   {
     title: "Bathware",
     machines: "Buff polishers, grinder-cum-polishers",
