@@ -1,0 +1,238 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
+
+.hero,
+.hero *,
+.hero *::before,
+.hero *::after {
+  box-sizing: border-box;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  min-height: 640px;
+  max-height: 980px;
+  overflow: hidden;
+  background: #ececea;
+  color: #0b0b0b;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* extra 3% bleed so parallax never shows an edge */
+.hero__bg-wrap {
+  position: absolute;
+  inset: -3%;
+  will-change: transform;
+}
+
+.hero__bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 18% 50%;
+  user-select: none;
+  pointer-events: none;
+  will-change: transform;
+}
+
+/* one soft highlight that sweeps across the photo on load */
+.hero__sweep {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 38%;
+  pointer-events: none;
+  background: linear-gradient(100deg, transparent 0%, rgba(255, 255, 255, 0.28) 50%, transparent 100%);
+  transform: skewX(-12deg);
+  mix-blend-mode: soft-light;
+}
+
+/* ---------- Copy ---------- */
+.hero__content {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  padding: 0 1.5rem 7.5rem;
+}
+
+.hero__copy {
+  width: 100%;
+  max-width: 34rem;
+  margin-left: auto;
+}
+
+.hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 1.4rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #e10600;
+}
+
+.hero__eyebrow-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 50%;
+  background: #e10600;
+  flex-shrink: 0;
+}
+
+.hero__title {
+  margin: 0;
+  font-weight: 500;
+  font-size: clamp(2.4rem, 4.25vw, 5rem);
+  line-height: 1.05;
+  letter-spacing: -0.045em;
+  color: #0b0b0b;
+}
+
+.hero__line-mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.1em;
+  margin-bottom: -0.1em;
+}
+
+.hero__line {
+  display: block;
+  transform-origin: left bottom;
+}
+
+.hero__dot {
+  display: inline-block;
+  color: #e10600;
+  transform-origin: 50% 80%;
+}
+
+.hero__lead {
+  margin: 1.75rem 0 0;
+  max-width: 25rem;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  letter-spacing: -0.005em;
+  color: #2c2c2e;
+}
+
+/* ---------- Spec card ---------- */
+.hero__specs {
+  position: absolute;
+  z-index: 12;
+  left: 1.25rem;
+  bottom: 1.5rem;
+  max-width: calc(100% - 2.5rem);
+  padding: 1rem 1.25rem;
+  border-left: 3px solid #0b0b0b;
+  border-radius: 0.5rem;
+  background: rgba(244, 244, 242, 0.82);
+  backdrop-filter: blur(14px) saturate(140%);
+  -webkit-backdrop-filter: blur(14px) saturate(140%);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.1);
+}
+
+.hero__specs-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.4rem;
+  margin: 0;
+}
+
+.hero__spec dt {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6b6b68;
+}
+
+.hero__spec dd {
+  margin: 0.3rem 0 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: #0b0b0b;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- Next button ---------- */
+.hero__next {
+  position: absolute;
+  z-index: 20;
+  right: 1.5rem;
+  bottom: 1.75rem;
+  width: 3.4rem;
+  height: 3.4rem;
+}
+
+.hero__next-circle {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 1px solid rgba(11, 11, 11, 0.85);
+  color: #0b0b0b;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.35);
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.hero__next-circle svg { transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
+.hero__next:hover .hero__next-circle { background: #0b0b0b; color: #fff; }
+.hero__next:hover .hero__next-circle svg { transform: translateX(3px); }
+
+.hero__next-ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 1px solid rgba(11, 11, 11, 0.45);
+  animation: hero-ring 2.6s ease-out infinite;
+  pointer-events: none;
+}
+@keyframes hero-ring {
+  0% { transform: scale(1); opacity: 0.7; }
+  100% { transform: scale(1.75); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero__next-ring { animation: none; }
+}
+
+/* ---------- Desktop ---------- */
+@media (min-width: 900px) {
+  .hero__content {
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 0 8vw 19vh 62%;
+  }
+
+  .hero__copy { margin-left: 0; max-width: none; }
+
+  .hero__specs { left: 3.5rem; bottom: 3.25rem; }
+  .hero__next { right: 8.4vw; bottom: 3.25rem; width: 4.3rem; height: 4.3rem; }
+}
+
+/* ---------- Phones: headline over the photo needs a readable scrim ---------- */
+@media (max-width: 899px) {
+  .hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    pointer-events: none;
+    background: linear-gradient(to top, rgba(236, 236, 234, 0.96) 8%, rgba(236, 236, 234, 0.7) 38%, rgba(236, 236, 234, 0) 66%);
+  }
+  .hero__content { padding-bottom: 9.5rem; }
+  .hero__specs { left: 1rem; right: 5.5rem; bottom: 1.25rem; padding: 0.8rem 1rem; }
+  .hero__specs-grid { gap: 0.7rem 1.4rem; }
+  .hero__spec dd { font-size: 0.95rem; }
+  .hero__next { right: 1rem; bottom: 1.4rem; }
+}

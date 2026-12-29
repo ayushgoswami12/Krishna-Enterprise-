@@ -47,11 +47,12 @@ function Seo({
             image: ogImage,
             brand: {
               "@type": "Brand",
-              name: "FastMake",
+              name: "Krishna Fast Make (FastMake)",
             },
             manufacturer: {
               "@type": "Organization",
               name: "Krishna Enterprise",
+              alternateName: "Krishna Fast Make",
               url: SITE_URL,
             },
             url: canonicalUrl,

@@ -1,0 +1,305 @@
+{
+ "start": "2026-12-02T04:40:05.719Z",
+ "round": 3,
+ "idle": 0,
+ "errors": 0,
+ "status": "open",
+ "history": [
+  {
+   "at": "2026-12-02T04:50:59.336Z",
+   "mode": "manual",
+   "status": "error",
+   "fails": 0,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-02T04:55:59.491Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 35,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-02T05:04:16.502Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 16,
+   "round": 2,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-12-02T05:12:15.214Z",
+   "mode": "manual",
+   "status": "open",
+   "fails": 1,
+   "round": 3,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "dist/index.html",
+  "dir": "D:\\Krishna Enterprise\\Krishna-Enterprise--main",
+  "kind": "product",
+  "start": "2026-12-02T04:40:05.719Z",
+  "by": "start.mjs",
+  "url": null,
+  "root": "dist",
+  "category": "Electric motors and industrial grinders",
+  "primary": "Request quote"
+ },
+ "manual": true,
+ "fp": "9f3472e13d3d437c",
+ "page": "dist/index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "phone-number",
+    "where": "script[type=\"application/ld+json\"] \"+91-9106243213\"",
+    "msg": "a telephone in a real dialable format in the JSON-LD: \"+91-9106243213\"; a visitor can dial it and reach a stranger (and 3 more like it: head <meta description>, head <meta og:description>, head <meta twitter:description>)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "script[type=\"application/ld+json\"] \"+91-9106243213\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "pinned",
+    "where": "section#capabilities > div.wrap.container \"Three workshop machine lines built for d\"",
+    "msg": "held on screen for 1 screen of scroll (position: sticky) while the page moves on (inside a dealt moment's section, [data-moment]: expected on every kind, two moments at most, house rule; its still is judged under reduced motion)",
+    "fix": "let the section scroll with the page",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "cta",
+    "where": "section#capabilities \"Three workshop machine lines built for d\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#brochure / section#rfq-section",
+    "msg": "390px between these sections, +38% against the median 284px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Machines\"",
+    "msg": "\"Machines\" goes to /Products, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(1) \"E-Class Three Phase0.5 to 5 HP, 415 V mo\"",
+    "msg": "\"E-Class Three Phase0.5 to 5 HP, 415 V mo\" goes to /product/3, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(2) \"A-Class Three PhaseIndustrial CI body mo\"",
+    "msg": "\"A-Class Three PhaseIndustrial CI body mo\" goes to /product/4, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.grid > div.menu-col.span-3:nth-of-type(1) > a:nth-of-type(3) \"Flange Mounting Motors415 V B5 flange dr\"",
+    "msg": "\"Flange Mounting Motors415 V B5 flange dr\" goes to /product/7, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(1) \"Bench Grinder Four BearingWheel sizes up\"",
+    "msg": "\"Bench Grinder Four BearingWheel sizes up\" goes to /product/1, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(2) \"Pipe Grinder Four BearingTube and cylind\"",
+    "msg": "\"Pipe Grinder Four BearingTube and cylind\" goes to /product/9, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.grid > div.menu-col.span-3:nth-of-type(2) > a:nth-of-type(3) \"Double Side Belt GrinderHeavy-duty dual \"",
+    "msg": "\"Double Side Belt GrinderHeavy-duty dual \" goes to /product/2, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "links",
+    "where": "div.wrap > div.grid > div.menu-col.span-3:nth-of-type(3) > a:nth-of-type(1) \"Buff Polisher Two BearingCompact worksho\"",
+    "msg": "\"Buff Polisher Two BearingCompact worksho\" goes to /product/10, which does not exist here",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div#root > header.nav > div.wrap.nav__bar > a.skip-link \"Skip to content\"",
+    "msg": "\"Skip to content\" opens a section headed \"Electric motors and grinders for workshops\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Capabilities\"",
+    "msg": "\"Capabilities\" opens a section headed \"Three workshop machine lines built for daily load\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"request quote\"",
+    "msg": "\"request quote\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "form-fields",
+    "where": "div.span-6.start-7:nth-of-type(2) > form.form > label.field.field--full:nth-of-type(4) > textarea",
+    "msg": "the count field lacks inputmode=\"numeric\": the phone shows the wrong keyboard and nothing fills it in",
+    "fix": "give each field its type, autocomplete and inputmode, never block paste or disable the button before a submit, and add the status line (references/system.md, Forms)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "container-edges",
+    "where": "div.wrap.container > div.mo-pc__text > ol.mo-pc__steps > li.mo-pc__step:nth-of-type(1) \"Induction and flange motorsE-Class, A-Cl\"",
+    "msg": "3 text blocks start on a left line at x 106, 26px from the container's left: text starts on the container's left, or on one split line (x 623, 732, 841) (also \"Bench and pipe grindersTwo- and \", \"Abrasive belt and buff polishers\") (it is in a scroll scene: told as a WARN) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#range / section#brochure",
+    "msg": "uneven space at the edge of a band: 50px outside its edge, 91px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#brochure > div.wrap > div.grid.grid--top > figure.frame.frame--photo \"FastMake motor and grinder catalogue Dow\"",
+    "msg": "stacked at this width, the visual starts 12px under the text and buttons above it (\"FastMake motor and grinder cat\"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "unit-break",
+    "where": "div.mo-pc__text > ol.mo-pc__steps > li.mo-pc__step:nth-of-type(1) > p \"E-Class, A-Class, and flange-mounted 415\"",
+    "msg": "\"415 V\" breaks across two lines: the number ends one line and its unit starts the next",
+    "fix": "keep a number with its unit: a no-break space (&nbsp;) between them",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 96,
+   "layout": 14
+  }
+ },
+ "open": [
+  {
+   "check": "phone-number",
+   "where": "script[type=\"application/ld+json\"] \"+91-9106243213\"",
+   "msg": "a telephone in a real dialable format in the JSON-LD: \"+91-9106243213\"; a visitor can dial it and reach a stranger (and 3 more like it: head <meta description>, head <meta og:description>, head <meta twitter:description>)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "script[type=\"application/ld+json\"] \"+91-9106243213\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 19,
+ "note": "the copy (the page showed no <main>, <section> or <h1> to lint); consistency.mjs gave no report (exit 1: Error: Chrome exited early (4294930433)); check.mjs could not run (exit 2: check: Chrome did not start)",
+ "at": "2026-12-02T05:12:15.215Z",
+ "roundKey": "9f3472e13d3d437c:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "openTold": true
+}

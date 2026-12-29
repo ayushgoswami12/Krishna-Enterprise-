@@ -3,53 +3,72 @@ import PropTypes from "prop-types";
 
 function OptimizedImage({
   src,
-  fallbackSrc,
-  alt,
-  className = "",
+  alt = "",
   width,
   height,
   priority = false,
+  className,
+  style,
   onClick,
+  loading,
+  decoding,
+  fetchPriority,
+  sizes,
+  onError,
   ...rest
 }) {
-  const [imgSrc, setImgSrc] = useState(src);
+  const [hasError, setHasError] = useState(false);
 
   useEffect(() => {
-    setImgSrc(src);
+    setHasError(false);
   }, [src]);
 
-  const handleError = () => {
-    if (fallbackSrc && imgSrc !== fallbackSrc) {
-      setImgSrc(fallbackSrc);
+  const resolvedLoading = loading ?? (priority ? "eager" : "lazy");
+  const resolvedDecoding = decoding ?? (priority ? "sync" : "async");
+  const resolvedFetchPriority = fetchPriority ?? (priority ? "high" : undefined);
+
+  const handleError = (event) => {
+    setHasError(true);
+    if (typeof onError === "function") {
+      onError(event);
     }
   };
 
+  const resolvedStyle = hasError ? { ...style, display: "none" } : style;
+
   return (
     <img
-      src={imgSrc}
+      src={src}
       alt={alt}
       width={width}
       height={height}
-      loading={priority ? "eager" : "lazy"}
-      decoding="async"
-      fetchPriority={priority ? "high" : "auto"}
-      onError={handleError}
-      onClick={onClick}
+      loading={resolvedLoading}
+      decoding={resolvedDecoding}
+      fetchPriority={resolvedFetchPriority}
+      sizes={sizes}
       className={className}
+      style={resolvedStyle}
+      onClick={onClick}
+      onError={handleError}
       {...rest}
     />
   );
 }
 
 OptimizedImage.propTypes = {
-  src: PropTypes.string.isRequired,
-  fallbackSrc: PropTypes.string,
-  alt: PropTypes.string.isRequired,
-  className: PropTypes.string,
+  src: PropTypes.string,
+  alt: PropTypes.string,
   width: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
   height: PropTypes.oneOfType([PropTypes.number, PropTypes.string]),
   priority: PropTypes.bool,
+  className: PropTypes.string,
+  style: PropTypes.object,
   onClick: PropTypes.func,
+  loading: PropTypes.string,
+  decoding: PropTypes.string,
+  fetchPriority: PropTypes.string,
+  sizes: PropTypes.string,
+  onError: PropTypes.func,
 };
 
 export default OptimizedImage;

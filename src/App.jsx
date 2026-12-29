@@ -1,15 +1,14 @@
+// src/App.jsx
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import HomePage from "./HomePage/HomePage";
 import Contact from "./ContactUs/Contact";
 import BenchGrinder from "./ProductsPage/BenchGrinder";
-import Eclasssthree from "./ProductsPage/Eclassthree";
-import Aclasssthree from "./ProductsPage/Aclassthree";
+import ACElectricMotor from "./ProductsPage/AcElectricMotor";
 import BeltSender from "./ProductsPage/BeltSender";
 import PolisherCum from "./ProductsPage/PolisherCum";
 import DoubleAbrasive from "./ProductsPage/DoubleAbrasive";
 import ProductsMain from "./ProductsPage/ProductsMain";
 import About from "./AboutUs/About";
-import FlangeMounting from "./ProductsPage/FlangeMounting";
 import PipeGrinder2 from "./ProductsPage/BenchGrinder2phase";
 import PipeGrinder4 from "./ProductsPage/PipeGrinder4";
 import Polishertwobearings from "./ProductsPage/Polishertwobearings";
@@ -28,11 +27,11 @@ const routes = createBrowserRouter(
     { path: "/About", element: <About /> },
     { path: "/product/1", element: <BenchGrinder /> },
     { path: "/product/2", element: <DoubleAbrasive /> },
-    { path: "/product/3", element: <Eclasssthree /> },
-    { path: "/product/4", element: <Aclasssthree /> },
+    { path: "/product/3", element: <ACElectricMotor /> },
+    { path: "/product/4", element: <ACElectricMotor /> },
     { path: "/product/5", element: <PolisherCum /> },
     { path: "/product/6", element: <BeltSender /> },
-    { path: "/product/7", element: <FlangeMounting /> },
+    { path: "/product/7", element: <ACElectricMotor /> },
     { path: "/product/8", element: <PipeGrinder2 /> },
     { path: "/product/9", element: <PipeGrinder4 /> },
     { path: "/product/10", element: <Polishertwobearings /> },
@@ -44,7 +43,6 @@ const routes = createBrowserRouter(
     { path: "/product/16", element: <HeavyDoubleSide /> },
   ],
   {
-    // Add a scroll-to-top behavior here
     onResolve: () => {
       window.scrollTo(0, 0);
     },
