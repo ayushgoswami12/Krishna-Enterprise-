@@ -22,7 +22,7 @@ const specs = [
   { label: "Standard", value: "ISO 9001:2015" },
   { label: "Winding", value: "100% Copper" },
 ];
-// new function
+// new function1
 /* Counts up to the year when it appears */
 function CountUp({ to, from = 1900, delay = 1.1, duration = 1.7, reduce }) {
   const mv = useMotionValue(reduce ? to : from);
